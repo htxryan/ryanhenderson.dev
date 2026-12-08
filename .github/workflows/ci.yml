@@ -66,7 +66,9 @@ jobs:
 
   e2e:
     name: Playwright IV scenarios
-    runs-on: ubuntu-latest
+    # Playwright installs browsers only on the Ubuntu releases it supports, and
+    # ubuntu-latest moved to 26.04, which it does not support yet.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     needs: verify
     steps:

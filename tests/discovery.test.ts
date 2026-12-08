@@ -253,6 +253,7 @@ describe("Tag archives (/tags/<tag>/)", () => {
     expect(html).toMatch(/anmerko/);
     expect(html).toMatch(/Claude Session Router/);
     expect(html).toMatch(/Claude Cache Compactor/);
+    expect(html).toMatch(/Claude Code Warden/);
     expect(html).toMatch(/Penmoss/);
     expect(html).not.toMatch(/Salata Recipe Finder/);
     // ProjectCard markup is reused.
